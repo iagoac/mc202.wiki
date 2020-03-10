@@ -1,0 +1,1 @@
+Bem vindos ao fórum de discussão da disciplina MC202 - Estruturas de Dados
